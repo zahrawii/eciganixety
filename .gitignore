@@ -1,0 +1,22 @@
+# Data files (public-use but too large for git)
+*.sas7bdat
+*.sas7bcat
+*.rds
+
+# Generated documents (reproducible from scripts)
+*.docx
+manuscript_draft*
+supplemental_material*
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
+~$*
+
+# PDF codebook (large, publicly available)
+*Codebook*.pdf
